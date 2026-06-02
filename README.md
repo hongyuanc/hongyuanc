@@ -1,6 +1,6 @@
 ### Hello
 
-I'm Hong, a Computer Science and Economics student at Boston University passionate about:
+I'm Hong, a Computer Science student at Cornell Tech passionate about:
 
 - Software engineering
 - Game dev
