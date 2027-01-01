@@ -6,4 +6,4 @@ I'm Hong, a Computer Science student at Cornell Tech passionate about:
 - Game dev
 - Engine dev
 
-[![@hongyuanc’s GitHub contributions in Commit Valley · Meadow](https://commit-valley.vercel.app/api/valley?username=hongyuanc&theme=meadow&style=card&format=gif)](https://commit-valley.vercel.app/?user=hongyuanc&theme=meadow)
+[![@hongyuanc’s GitHub contributions in Commit Valley · Sakura](https://commit-valley.vercel.app/api/valley?username=hongyuanc&theme=sakura&style=evolution&format=gif&biome=vale)](https://commit-valley.vercel.app/?user=hongyuanc&theme=sakura&biome=vale&year=rolling)
